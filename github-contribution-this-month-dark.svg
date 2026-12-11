@@ -54,7 +54,7 @@
           font-size="18"
           font-weight="700"
         >
-          693
+          695
         </text>
     
 
@@ -203,14 +203,14 @@
         
 
         <polygon
-          points="72.00,312.00 72.00,229.20 167.11,132.85 262.22,105.00 357.33,272.86 452.44,304.47 547.56,306.73 642.67,312.00 737.78,311.25 832.89,312.00 928.00,312.00 928.00,312.00"
+          points="72.00,312.00 72.00,229.20 157.60,132.85 243.20,105.00 328.80,272.86 414.40,304.47 500.00,306.73 585.60,312.00 671.20,311.25 756.80,312.00 842.40,312.00 928.00,310.49 928.00,312.00"
           fill="#36BCF7"
           opacity="0.10"
         />
     
 
         <polyline
-          points="72.00,229.20 167.11,132.85 262.22,105.00 357.33,272.86 452.44,304.47 547.56,306.73 642.67,312.00 737.78,311.25 832.89,312.00 928.00,312.00"
+          points="72.00,229.20 157.60,132.85 243.20,105.00 328.80,272.86 414.40,304.47 500.00,306.73 585.60,312.00 671.20,311.25 756.80,312.00 842.40,312.00 928.00,310.49"
           fill="none"
           stroke="#36BCF7"
           stroke-width="3"
@@ -228,7 +228,7 @@
         
 
             <circle
-              cx="167.11"
+              cx="157.60"
               cy="132.85"
               r="2.8"
               fill="#36BCF7"
@@ -236,7 +236,7 @@
         
 
             <circle
-              cx="262.22"
+              cx="243.20"
               cy="105.00"
               r="2.8"
               fill="#36BCF7"
@@ -244,7 +244,7 @@
         
 
             <circle
-              cx="357.33"
+              cx="328.80"
               cy="272.86"
               r="2.8"
               fill="#36BCF7"
@@ -252,7 +252,7 @@
         
 
             <circle
-              cx="452.44"
+              cx="414.40"
               cy="304.47"
               r="2.8"
               fill="#36BCF7"
@@ -260,7 +260,7 @@
         
 
             <circle
-              cx="547.56"
+              cx="500.00"
               cy="306.73"
               r="2.8"
               fill="#36BCF7"
@@ -268,7 +268,7 @@
         
 
             <circle
-              cx="642.67"
+              cx="585.60"
               cy="312.00"
               r="2.8"
               fill="#36BCF7"
@@ -276,7 +276,7 @@
         
 
             <circle
-              cx="737.78"
+              cx="671.20"
               cy="311.25"
               r="2.8"
               fill="#36BCF7"
@@ -284,7 +284,15 @@
         
 
             <circle
-              cx="832.89"
+              cx="756.80"
+              cy="312.00"
+              r="2.8"
+              fill="#36BCF7"
+            />
+        
+
+            <circle
+              cx="842.40"
               cy="312.00"
               r="2.8"
               fill="#36BCF7"
@@ -293,14 +301,14 @@
 
             <circle
               cx="928.00"
-              cy="312.00"
+              cy="310.49"
               r="2.8"
               fill="#36BCF7"
             />
         
 
         <circle
-          cx="262.22"
+          cx="243.20"
           cy="105.00"
           r="6"
           fill="#0d1117"
@@ -322,7 +330,7 @@
         
 
             <text
-              x="262.22"
+              x="243.20"
               y="343"
               text-anchor="middle"
               fill="#8b949e"
@@ -334,7 +342,7 @@
         
 
             <text
-              x="357.33"
+              x="328.80"
               y="343"
               text-anchor="middle"
               fill="#8b949e"
@@ -346,31 +354,31 @@
         
 
             <text
-              x="452.44"
+              x="500.00"
               y="343"
               text-anchor="middle"
               fill="#8b949e"
               font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
               font-size="11"
             >
-              Dec 5
+              Dec 6
             </text>
         
 
             <text
-              x="642.67"
+              x="671.20"
               y="343"
               text-anchor="middle"
               fill="#8b949e"
               font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
               font-size="11"
             >
-              Dec 7
+              Dec 8
             </text>
         
 
             <text
-              x="832.89"
+              x="756.80"
               y="343"
               text-anchor="middle"
               fill="#8b949e"
@@ -389,7 +397,7 @@
               font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
               font-size="11"
             >
-              Dec 10
+              Dec 11
             </text>
         
 
@@ -400,7 +408,7 @@
           font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
           font-size="10"
         >
-          Best day: 275 · Average/day: 69.3 · Active days: 7/10
+          Best day: 275 · Average/day: 63.2 · Active days: 8/11
         </text>
     
 </svg>
